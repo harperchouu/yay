@@ -61,7 +61,8 @@ body{
 .interactive,
 .data,
 .graphic,
-.reporting{
+.reporting,
+.resume{
     display: flex;
     align-items: end;
     width: fit-content;   
@@ -83,7 +84,8 @@ body{
 .interactive:hover,
 .data:hover,
 .graphic:hover,
-.reporting:hover{
+.reporting:hover,
+.resume:hover{
 
     color: rgb(151, 119, 186);
     
